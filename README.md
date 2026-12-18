@@ -51,7 +51,7 @@ This follows the [Vite GitHub Pages guide](https://vite.dev/guide/static-deploy.
 
 ## UI and content
 
-- Nine roles are shown in a compact timeline. Select any role to read all achievements and technologies.
+- Eight roles are shown in a compact timeline. Select any role to read all achievements and technologies.
 - The full toolkit expands below the four featured technology brands.
 - Native anchors, keyboard-operable disclosures, visible focus styles, reduced-motion support, and email/telephone links are included.
 - Print styles are provided for the CV, role details and full toolkit. Browser print-preview behavior still needs visual verification.

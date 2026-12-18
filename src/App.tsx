@@ -26,6 +26,16 @@ const keySkills = [
   { label: 'Node.js', icon: siNodedotjs },
 ]
 
+function TimelineDate({ period }: { period: string }) {
+  const [start, end] = period.split('–')
+  // Wrap long ranges like "Jul 2022–Mar 2025" between dates in the narrow column.
+  return (
+    <div className="timeline-date">
+      {end && start.includes(' ') ? <>{start}–<br />{end}</> : period}
+    </div>
+  )
+}
+
 function App() {
   const [activeSection, setActiveSection] = useState('overview')
 
@@ -79,9 +89,9 @@ function App() {
           <section id="experience" className="experience-section" aria-labelledby="experience-title">
             <h2 id="experience-title" className="section-title">Experience journey</h2>
             <ol className="timeline">
-              {experiences.map((experience, index) => (
+              {experiences.map((experience) => (
                 <li className="timeline-row" key={experience.id}>
-                  <div className="timeline-date">{index < 4 ? <>{experience.period.split("–")[0]}–<br />{experience.period.split("–")[1]}</> : experience.period}</div>
+                  <TimelineDate period={experience.period} />
                   <span className="timeline-marker" aria-hidden="true" />
                   <details className="role-details">
                     <summary aria-label={`Details: ${experience.role} at ${experience.company}`}>

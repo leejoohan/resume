@@ -80,13 +80,14 @@ export const experiences: Experience[] = [
     role: "Senior Consultant / IT Manager",
     company: "JointHire Singapore Pte Ltd.",
     summary:
-      "Led the IT team and integrated recruitment platforms and workflows.",
+      "Led recruitment platform integrations and managed pre-sales.",
     highlights: [
       "Led and mentored the IT team delivering recruitment technology and platform integrations.",
+      "Managed pre-sales from client discovery through solution proposals, contributing to a 20% increase in client acquisition and contract renewals.",
       "Architected AWS queue systems to synchronize job postings, candidate applications and recruiter workflows across platforms.",
       "Automated data exchange between applicant tracking systems, job boards and HR management systems.",
       "Used AWS Lambda and ECS in serverless and microservices architectures to support changing hiring demand.",
-      "Aligned technology priorities with executives and engineering, security and business teams.",
+      "Worked with clients, executives and engineering teams to define project scope and delivery priorities.",
     ],
     technologies: [
       "Laravel",
@@ -106,50 +107,17 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    id: "ideal-consulting",
-    period: "Sep 2024–Mar 2025",
-    start: "2024-09",
-    end: "2025-03",
-    role: "Senior Consultant",
-    company: "Ideal Consulting Sdn Bhd",
-    summary:
-      "ERP delivery, pre-sales, account management and technical leadership.",
-    highlights: [
-      "Led an ERP upgrade and custom e-invoice compliance integration that improved process efficiency by 30%.",
-      "Managed end-to-end pre-sales engagements, contributing to a 20% increase in client acquisition and contract renewals.",
-      "Directed cross-functional delivery of cloud solutions with improved disaster recovery and 99.9% uptime.",
-      "Delivered turnkey technology projects for government-linked companies, government organisations and multinational businesses.",
-      "Managed stakeholder relationships and translated business requirements into technical priorities.",
-    ],
-    technologies: [
-      "Laravel",
-      "VB.NET",
-      "ASP",
-      "Flutter",
-      "Node.js",
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Vue",
-      "Python",
-      "AWS",
-      "Serverless",
-      "Lambda",
-      "Sage X3",
-      "MSSQL",
-      "XML",
-    ],
-  },
-  {
     id: "veltra",
-    period: "Jul 2022–Aug 2024",
+    period: "Jul 2022–Mar 2025",
     start: "2022-07",
-    end: "2024-08",
+    end: "2025-03",
     role: "Senior Software Engineer",
     company: "Veltra Malaysia Sdn Bhd",
     summary:
-      "Modernised in-house products, microservices and AWS infrastructure.",
+      "Modernised applications, ERP workflows and AWS infrastructure.",
     highlights: [
+      "Led an ERP upgrade and integrated e-invoicing to meet compliance requirements, improving process efficiency by 30%.",
+      "Led a cross-functional team that improved disaster recovery and achieved 99.9% uptime for cloud services.",
       "Upgraded microservices, server infrastructure and application architecture.",
       "Designed and maintained AWS components using CloudFront, Cognito, S3, SQS, Lambda and RDS, alongside caching services.",
       "Renewed user authentication and back-office functionality in existing systems.",
@@ -158,6 +126,7 @@ export const experiences: Experience[] = [
     technologies: [
       "CakePHP",
       "Phalcon",
+      "Sage X3",
       "Node.js",
       "TypeScript",
       "React",
@@ -299,12 +268,12 @@ export const impacts: Impact[] = [
   {
     value: "30%",
     label: "Process efficiency improvement",
-    context: "Ideal Consulting · ERP and e-invoice",
+    context: "Veltra Malaysia · ERP and e-invoicing",
   },
   {
     value: "20%",
     label: "Increase in client acquisition & renewals",
-    context: "Ideal Consulting · pre-sales",
+    context: "JointHire Singapore · pre-sales",
   },
   {
     value: "2,000+",
@@ -351,7 +320,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: "Additional technologies listed",
-    skills: ["Express", "Angular", "React Native", "Flutter", "Ionic", "AI / LLM"],
+    skills: ["Express", "Angular", "React Native", "Flutter", "Ionic", "VB.NET", "ASP", "AI / LLM"],
   },
   {
     label: "Development tools & styling",
